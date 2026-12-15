@@ -679,4 +679,5 @@ $lang = array_merge($lang, array(
 	'NO_MEMBER'		=> 'Žádná členství ve skupinách',
 	'NO_PENDING'	=> 'Žádné čekající členství',
 	'NO_NONMEMBER'	=> 'Žádné skupiny bez členství',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Vedoucí skupin mohou měnit podrobnosti o svých uživatelských skupinách, například název, popis, barvu, hodnost nebo avatar, a přidávat, odebírat či schvalovat členy. V závislosti na vašich oprávněních nemusí být některé z těchto možností dostupné.',
 ));

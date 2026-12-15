@@ -92,4 +92,6 @@ $lang = array_merge($lang, array(
 	'USER_GROUP_DEMOTE'			=> 'Odebrat moderátorství',
 	'USER_GROUP_DEMOTE_CONFIRM'	=> 'Opravdu chcete odstoupit jako moderátor skupiny?',
 	'USER_GROUP_DEMOTED'		=> 'Vedení skupiny bylo úspěšně odebráno.',
+	'GROUP_LEADER_RESTRICTED'	=> 'Některé skupiny, jejichž jste vedoucím, zde nejsou uvedeny. Speciální skupiny a skupiny s administrátorskými oprávněními mohou spravovat pouze administrátoři fóra v administraci fóra.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'	=> 'Speciální skupiny a skupiny s administrátorskými oprávněními mohou spravovat pouze administrátoři fóra v administraci fóra.',
 ));
