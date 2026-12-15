@@ -152,4 +152,5 @@ $lang = array_merge($lang, array(
 	'VIEW_SKYPE_PROFILE'	=> 'Zobrazit Skype profil',
 	'VIEW_TWITTER_PROFILE'	=> 'Zobrazit profil na síti X',
 	'VIEW_YOUTUBE_PROFILE'	=> 'Zobrazit YouTube profil',
+	'USER_BANNED'	=> 'Zablokován',
 ));

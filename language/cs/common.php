@@ -1030,6 +1030,12 @@ $lang = array_merge($lang, array(
 		'Oct'		=> 'říj',
 		'Nov'		=> 'lis',
 		'Dec'		=> 'pro',
+		'MERIDIEM'	=> array(
+			'am'	=> 'dop.',
+			'pm'	=> 'odp.',
+			'AM'	=> 'DOP.',
+			'PM'	=> 'ODP.',
+		),
 	),
 
 	// Timezones can be translated. We use this for the Etc/GMT timezones here,
@@ -1504,10 +1510,14 @@ $lang = array_merge($lang, array(
 		'F j, Y, g:i a'			=> 'leden 10, 2005, 5:57 pm',
 		'|d M Y| H:i'			=> '10 led 2005 17:54 [Relativní dny]',
 		'|F jS, Y|, g:i a'		=> 'dnes, 1:37 pm / leden 1., 2007, 1:37 pm',
+		'M jS, \'y, H:i'	=> '1. led, 07, 13:37',
+		'F jS, Y, g:i a'	=> '1. ledna 2007, 1:37 odp.',
+		'|d M Y|, H:i'	=> 'Dnes, 13:37 / 01. led 2007, 13:37',
 	),
 
 	// The default dateformat which will be used on new installs in this language
 	// Translators should change this if a the usual date format is different
 	'default_dateformat'	=> 'D d. M Y G:i:s', // po 10. leden 2005 17:57:23
 
+	'CONFIRM_EXPIRED'	=> 'Platnost tohoto potvrzení vypršela. Potvrďte prosím znovu.<br><br>%s',
 ));

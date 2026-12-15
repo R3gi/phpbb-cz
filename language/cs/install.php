@@ -606,4 +606,5 @@ $lang = array_merge($lang, array(
 	'CONV_SAVED_MESSAGES'				=> 'Uložené zprávy',
 
 	'PRE_CONVERT_COMPLETE'			=> 'Všechny předběžné kroky pro konverzi byly úspěšně dokončeny. Nyní můžete začít se samotnou konverzí. Vezměte prosím na vědomí, že možná budete muset manuálně upravit nastavení a provést několik věcí. Po konverzi pozorně zkontrolujte přiřazená oprávnění, znovu vytvořte vyhledávací index, který nebude zkonvertován a ujistěte se, že soubory - např. avatary a smajlíci - byly správně zkopírovány.',
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Musíte zadat název domény.',
 ));

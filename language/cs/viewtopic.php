@@ -124,4 +124,5 @@ $lang = array_merge($lang, array(
 	'VIEW_UNREAD_POST'		=> 'Přejít na nepřečtené příspěvky',
 	'VOTE_SUBMITTED'		=> 'Váš hlas byl přijat.',
 	'VOTE_CONVERTED'		=> 'Nelze změnit hlas u&nbsp;převedených hlasování.',
+	'VOTE_ALREADY_CAST'	=> 'V této anketě jste již hlasovali.',
 ));

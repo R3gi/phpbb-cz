@@ -638,4 +638,5 @@ $lang = array_merge($lang, array(
 	'JAB_VERIFY_PEER_EXPLAIN'		=> 'Vyžadovat ověření certifikátu Jabber serveru. <br><em><strong>Upozornění:</strong> Připojení k peerům s neověřeným SSL certifikátem může znamenat narušení bezpečnosti.</em>',
 	'JAB_VERIFY_PEER_NAME'			=> 'Ověřit název Jabber peerů',
 	'JAB_VERIFY_PEER_NAME_EXPLAIN'	=> 'Vyžadovat ověření názvu peerů Jabber serverů s SSL/TLS připojením.<em><strong>Upozornění:</strong> Připojení k neověřeným peerům může znamenat narušení bezpečnosti.</em>',
+	'COOKIE_NAME_INVALID'	=> 'Název cookie smí obsahovat pouze alfanumerické znaky, podtržítka a pomlčky.',
 ));
